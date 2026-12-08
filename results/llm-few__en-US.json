@@ -1,0 +1,5012 @@
+{
+  "model": "llm-few",
+  "locale": "en-US",
+  "train_locale": "en-US",
+  "n_test": 1000,
+  "accuracy": 0.821,
+  "macro_f1": 0.8104814253999666,
+  "train_seconds": 0.01,
+  "ms_per_request": null,
+  "predictions": [
+    {
+      "id": "0",
+      "gold": "alarm_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "31",
+      "gold": "iot_cleaning",
+      "pred": "iot_cleaning"
+    },
+    {
+      "id": "41",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "59",
+      "gold": "alarm_remove",
+      "pred": "alarm_remove"
+    },
+    {
+      "id": "61",
+      "gold": "alarm_query",
+      "pred": "alarm_query"
+    },
+    {
+      "id": "80",
+      "gold": "iot_hue_lightup",
+      "pred": "iot_hue_lightup"
+    },
+    {
+      "id": "85",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "86",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "100",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "102",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "103",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "124",
+      "gold": "general_joke",
+      "pred": "general_joke"
+    },
+    {
+      "id": "169",
+      "gold": "takeaway_query",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "178",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "182",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "197",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "219",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "220",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "250",
+      "gold": "play_music",
+      "pred": "music_likeness"
+    },
+    {
+      "id": "254",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "286",
+      "gold": "iot_hue_lighton",
+      "pred": "iot_hue_lighton"
+    },
+    {
+      "id": "299",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "321",
+      "gold": "iot_wemo_off",
+      "pred": "iot_wemo_off"
+    },
+    {
+      "id": "322",
+      "gold": "iot_wemo_on",
+      "pred": "iot_wemo_on"
+    },
+    {
+      "id": "333",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "348",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "355",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "362",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "385",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "407",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "412",
+      "gold": "general_joke",
+      "pred": "general_joke"
+    },
+    {
+      "id": "424",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "426",
+      "gold": "iot_wemo_on",
+      "pred": "iot_wemo_on"
+    },
+    {
+      "id": "427",
+      "gold": "iot_hue_lightoff",
+      "pred": "iot_hue_lightoff"
+    },
+    {
+      "id": "428",
+      "gold": "iot_hue_lightoff",
+      "pred": "iot_hue_lightoff"
+    },
+    {
+      "id": "442",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "456",
+      "gold": "iot_hue_lightchange",
+      "pred": "iot_hue_lightchange"
+    },
+    {
+      "id": "506",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "555",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "588",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "590",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "625",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "635",
+      "gold": "iot_cleaning",
+      "pred": "iot_cleaning"
+    },
+    {
+      "id": "726",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "730",
+      "gold": "iot_hue_lightoff",
+      "pred": "iot_hue_lightoff"
+    },
+    {
+      "id": "751",
+      "gold": "audio_volume_mute",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "765",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "767",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "782",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "790",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "837",
+      "gold": "news_query",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "862",
+      "gold": "alarm_query",
+      "pred": "alarm_query"
+    },
+    {
+      "id": "870",
+      "gold": "music_likeness",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "951",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "964",
+      "gold": "iot_hue_lightdim",
+      "pred": "iot_hue_lightdim"
+    },
+    {
+      "id": "997",
+      "gold": "iot_hue_lightoff",
+      "pred": "iot_hue_lightoff"
+    },
+    {
+      "id": "1014",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "1043",
+      "gold": "takeaway_order",
+      "pred": "takeaway_order"
+    },
+    {
+      "id": "1047",
+      "gold": "play_music",
+      "pred": "music_query"
+    },
+    {
+      "id": "1048",
+      "gold": "audio_volume_down",
+      "pred": "audio_volume_down"
+    },
+    {
+      "id": "1065",
+      "gold": "audio_volume_other",
+      "pred": "audio_volume_other"
+    },
+    {
+      "id": "1071",
+      "gold": "iot_hue_lightup",
+      "pred": "iot_hue_lightup"
+    },
+    {
+      "id": "1072",
+      "gold": "iot_hue_lightup",
+      "pred": "audio_volume_other"
+    },
+    {
+      "id": "1076",
+      "gold": "music_dislikeness",
+      "pred": "music_dislikeness"
+    },
+    {
+      "id": "1084",
+      "gold": "news_query",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "1093",
+      "gold": "news_query",
+      "pred": "social_query"
+    },
+    {
+      "id": "1098",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "1120",
+      "gold": "news_query",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "1127",
+      "gold": "play_music",
+      "pred": "music_settings"
+    },
+    {
+      "id": "1158",
+      "gold": "general_joke",
+      "pred": "general_joke"
+    },
+    {
+      "id": "1202",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "1249",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "1266",
+      "gold": "datetime_convert",
+      "pred": "datetime_convert"
+    },
+    {
+      "id": "1294",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "1301",
+      "gold": "news_query",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "1318",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "1351",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "1352",
+      "gold": "audio_volume_down",
+      "pred": "audio_volume_down"
+    },
+    {
+      "id": "1404",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "1423",
+      "gold": "news_query",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "1440",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "1449",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "1454",
+      "gold": "alarm_remove",
+      "pred": "alarm_remove"
+    },
+    {
+      "id": "1458",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "1483",
+      "gold": "alarm_query",
+      "pred": "alarm_query"
+    },
+    {
+      "id": "1489",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "1513",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "1533",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "1549",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "1575",
+      "gold": "iot_cleaning",
+      "pred": "iot_cleaning"
+    },
+    {
+      "id": "1630",
+      "gold": "audio_volume_up",
+      "pred": "audio_volume_up"
+    },
+    {
+      "id": "1636",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "1653",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "1655",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "1658",
+      "gold": "alarm_query",
+      "pred": "alarm_query"
+    },
+    {
+      "id": "1703",
+      "gold": "iot_cleaning",
+      "pred": "iot_cleaning"
+    },
+    {
+      "id": "1710",
+      "gold": "music_settings",
+      "pred": "music_settings"
+    },
+    {
+      "id": "1715",
+      "gold": "audio_volume_down",
+      "pred": "audio_volume_down"
+    },
+    {
+      "id": "1719",
+      "gold": "alarm_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "1722",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "1744",
+      "gold": "music_likeness",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "1745",
+      "gold": "music_likeness",
+      "pred": "music_likeness"
+    },
+    {
+      "id": "1756",
+      "gold": "iot_hue_lightup",
+      "pred": "iot_hue_lightup"
+    },
+    {
+      "id": "1777",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "1778",
+      "gold": "iot_hue_lightdim",
+      "pred": "iot_hue_lightdim"
+    },
+    {
+      "id": "1784",
+      "gold": "iot_hue_lightoff",
+      "pred": "iot_hue_lightoff"
+    },
+    {
+      "id": "1794",
+      "gold": "news_query",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "1808",
+      "gold": "music_query",
+      "pred": "music_query"
+    },
+    {
+      "id": "1812",
+      "gold": "iot_coffee",
+      "pred": "iot_coffee"
+    },
+    {
+      "id": "1830",
+      "gold": "takeaway_order",
+      "pred": "cooking_query"
+    },
+    {
+      "id": "1872",
+      "gold": "music_likeness",
+      "pred": "music_likeness"
+    },
+    {
+      "id": "1913",
+      "gold": "alarm_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "1940",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "1993",
+      "gold": "iot_hue_lightup",
+      "pred": "iot_hue_lightup"
+    },
+    {
+      "id": "2007",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "2016",
+      "gold": "iot_hue_lightdim",
+      "pred": "iot_hue_lightdim"
+    },
+    {
+      "id": "2035",
+      "gold": "takeaway_query",
+      "pred": "takeaway_query"
+    },
+    {
+      "id": "2085",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "2094",
+      "gold": "music_query",
+      "pred": "music_query"
+    },
+    {
+      "id": "2108",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "2163",
+      "gold": "takeaway_query",
+      "pred": "takeaway_query"
+    },
+    {
+      "id": "2164",
+      "gold": "takeaway_query",
+      "pred": "cooking_query"
+    },
+    {
+      "id": "2165",
+      "gold": "takeaway_query",
+      "pred": "cooking_query"
+    },
+    {
+      "id": "2167",
+      "gold": "alarm_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "2178",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "2205",
+      "gold": "audio_volume_mute",
+      "pred": "audio_volume_mute"
+    },
+    {
+      "id": "2206",
+      "gold": "audio_volume_mute",
+      "pred": "audio_volume_mute"
+    },
+    {
+      "id": "2220",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "2225",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "2234",
+      "gold": "iot_hue_lightup",
+      "pred": "iot_hue_lightup"
+    },
+    {
+      "id": "2237",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "2263",
+      "gold": "iot_hue_lightdim",
+      "pred": "iot_hue_lightdim"
+    },
+    {
+      "id": "2265",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "2288",
+      "gold": "iot_coffee",
+      "pred": "iot_coffee"
+    },
+    {
+      "id": "2320",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "2322",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "2334",
+      "gold": "alarm_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "2338",
+      "gold": "takeaway_order",
+      "pred": "takeaway_order"
+    },
+    {
+      "id": "2373",
+      "gold": "music_query",
+      "pred": "music_query"
+    },
+    {
+      "id": "2414",
+      "gold": "takeaway_order",
+      "pred": "takeaway_order"
+    },
+    {
+      "id": "2438",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "2447",
+      "gold": "takeaway_order",
+      "pred": "takeaway_order"
+    },
+    {
+      "id": "2496",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "2498",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "2512",
+      "gold": "iot_coffee",
+      "pred": "iot_coffee"
+    },
+    {
+      "id": "2548",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "2551",
+      "gold": "iot_hue_lightchange",
+      "pred": "iot_hue_lightchange"
+    },
+    {
+      "id": "2560",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "2564",
+      "gold": "alarm_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "2573",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "2639",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "2673",
+      "gold": "alarm_query",
+      "pred": "alarm_query"
+    },
+    {
+      "id": "2678",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "2690",
+      "gold": "iot_wemo_off",
+      "pred": "iot_wemo_off"
+    },
+    {
+      "id": "2704",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "2709",
+      "gold": "play_music",
+      "pred": "music_likeness"
+    },
+    {
+      "id": "2717",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "2780",
+      "gold": "music_likeness",
+      "pred": "recommendation_events"
+    },
+    {
+      "id": "2795",
+      "gold": "audio_volume_mute",
+      "pred": "audio_volume_mute"
+    },
+    {
+      "id": "2798",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "2812",
+      "gold": "iot_coffee",
+      "pred": "iot_coffee"
+    },
+    {
+      "id": "2816",
+      "gold": "iot_hue_lightchange",
+      "pred": "iot_hue_lightdim"
+    },
+    {
+      "id": "2840",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "2859",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "2868",
+      "gold": "iot_coffee",
+      "pred": "iot_coffee"
+    },
+    {
+      "id": "2903",
+      "gold": "iot_cleaning",
+      "pred": "iot_cleaning"
+    },
+    {
+      "id": "2917",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "2921",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "2927",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "2931",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "2957",
+      "gold": "alarm_query",
+      "pred": "alarm_query"
+    },
+    {
+      "id": "2960",
+      "gold": "iot_cleaning",
+      "pred": "iot_cleaning"
+    },
+    {
+      "id": "2985",
+      "gold": "alarm_remove",
+      "pred": "alarm_remove"
+    },
+    {
+      "id": "3002",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "3034",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "3039",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "3060",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "3077",
+      "gold": "iot_wemo_off",
+      "pred": "iot_wemo_off"
+    },
+    {
+      "id": "3098",
+      "gold": "iot_hue_lightoff",
+      "pred": "iot_hue_lightoff"
+    },
+    {
+      "id": "3117",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "3118",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "3127",
+      "gold": "general_quirky",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "3175",
+      "gold": "audio_volume_mute",
+      "pred": "audio_volume_mute"
+    },
+    {
+      "id": "3184",
+      "gold": "iot_wemo_on",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "3193",
+      "gold": "music_likeness",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "3207",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "3228",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "3264",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "3280",
+      "gold": "iot_hue_lightdim",
+      "pred": "iot_hue_lightdim"
+    },
+    {
+      "id": "3326",
+      "gold": "iot_wemo_off",
+      "pred": "iot_wemo_off"
+    },
+    {
+      "id": "3337",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "3349",
+      "gold": "audio_volume_up",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "3386",
+      "gold": "iot_hue_lightoff",
+      "pred": "iot_hue_lightdim"
+    },
+    {
+      "id": "3398",
+      "gold": "alarm_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "3400",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "3426",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "3441",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "3444",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "3447",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "3460",
+      "gold": "audio_volume_mute",
+      "pred": "audio_volume_mute"
+    },
+    {
+      "id": "3503",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "3507",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "3516",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "3522",
+      "gold": "iot_hue_lighton",
+      "pred": "iot_hue_lighton"
+    },
+    {
+      "id": "3539",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "3554",
+      "gold": "play_music",
+      "pred": "music_likeness"
+    },
+    {
+      "id": "3562",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "3566",
+      "gold": "datetime_query",
+      "pred": "datetime_convert"
+    },
+    {
+      "id": "3568",
+      "gold": "iot_coffee",
+      "pred": "iot_coffee"
+    },
+    {
+      "id": "3586",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "3590",
+      "gold": "audio_volume_up",
+      "pred": "audio_volume_up"
+    },
+    {
+      "id": "3595",
+      "gold": "iot_hue_lightup",
+      "pred": "iot_hue_lightup"
+    },
+    {
+      "id": "3600",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "3603",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "3669",
+      "gold": "datetime_convert",
+      "pred": "datetime_convert"
+    },
+    {
+      "id": "3671",
+      "gold": "takeaway_query",
+      "pred": "takeaway_order"
+    },
+    {
+      "id": "3674",
+      "gold": "iot_hue_lightchange",
+      "pred": "iot_hue_lightchange"
+    },
+    {
+      "id": "3683",
+      "gold": "music_likeness",
+      "pred": "music_likeness"
+    },
+    {
+      "id": "3686",
+      "gold": "play_music",
+      "pred": "music_likeness"
+    },
+    {
+      "id": "3695",
+      "gold": "alarm_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "3702",
+      "gold": "alarm_query",
+      "pred": "alarm_query"
+    },
+    {
+      "id": "3762",
+      "gold": "iot_hue_lightup",
+      "pred": "iot_hue_lightup"
+    },
+    {
+      "id": "3774",
+      "gold": "iot_wemo_off",
+      "pred": "iot_wemo_off"
+    },
+    {
+      "id": "3775",
+      "gold": "iot_wemo_off",
+      "pred": "iot_wemo_off"
+    },
+    {
+      "id": "3780",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "3834",
+      "gold": "iot_hue_lightdim",
+      "pred": "iot_hue_lightdim"
+    },
+    {
+      "id": "3835",
+      "gold": "takeaway_order",
+      "pred": "takeaway_order"
+    },
+    {
+      "id": "3852",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "3864",
+      "gold": "music_query",
+      "pred": "music_query"
+    },
+    {
+      "id": "3870",
+      "gold": "alarm_query",
+      "pred": "alarm_query"
+    },
+    {
+      "id": "3960",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "3995",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "4013",
+      "gold": "iot_cleaning",
+      "pred": "iot_cleaning"
+    },
+    {
+      "id": "4017",
+      "gold": "alarm_remove",
+      "pred": "alarm_remove"
+    },
+    {
+      "id": "4024",
+      "gold": "iot_wemo_off",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "4031",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "4048",
+      "gold": "takeaway_query",
+      "pred": "recommendation_locations"
+    },
+    {
+      "id": "4058",
+      "gold": "play_music",
+      "pred": "music_likeness"
+    },
+    {
+      "id": "4073",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "4077",
+      "gold": "iot_hue_lightoff",
+      "pred": "iot_hue_lightoff"
+    },
+    {
+      "id": "4084",
+      "gold": "iot_coffee",
+      "pred": "iot_coffee"
+    },
+    {
+      "id": "4090",
+      "gold": "audio_volume_up",
+      "pred": "audio_volume_up"
+    },
+    {
+      "id": "4104",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "4116",
+      "gold": "play_music",
+      "pred": "music_settings"
+    },
+    {
+      "id": "4121",
+      "gold": "alarm_query",
+      "pred": "alarm_query"
+    },
+    {
+      "id": "4130",
+      "gold": "alarm_query",
+      "pred": "alarm_query"
+    },
+    {
+      "id": "4136",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "4152",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "4166",
+      "gold": "audio_volume_other",
+      "pred": "audio_volume_other"
+    },
+    {
+      "id": "4174",
+      "gold": "iot_hue_lightchange",
+      "pred": "iot_hue_lightchange"
+    },
+    {
+      "id": "4189",
+      "gold": "music_query",
+      "pred": "music_query"
+    },
+    {
+      "id": "4205",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "4212",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "4216",
+      "gold": "general_joke",
+      "pred": "general_joke"
+    },
+    {
+      "id": "4227",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "4240",
+      "gold": "iot_cleaning",
+      "pred": "iot_cleaning"
+    },
+    {
+      "id": "4268",
+      "gold": "music_settings",
+      "pred": "music_settings"
+    },
+    {
+      "id": "4271",
+      "gold": "iot_coffee",
+      "pred": "iot_coffee"
+    },
+    {
+      "id": "4305",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "4334",
+      "gold": "social_query",
+      "pred": "social_query"
+    },
+    {
+      "id": "4346",
+      "gold": "iot_hue_lightoff",
+      "pred": "iot_hue_lightoff"
+    },
+    {
+      "id": "4436",
+      "gold": "weather_query",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "4439",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "4449",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "4492",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "4502",
+      "gold": "datetime_query",
+      "pred": "datetime_convert"
+    },
+    {
+      "id": "4516",
+      "gold": "iot_hue_lightchange",
+      "pred": "iot_hue_lightchange"
+    },
+    {
+      "id": "4524",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "4547",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "4567",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "4589",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "4638",
+      "gold": "audio_volume_other",
+      "pred": "audio_volume_other"
+    },
+    {
+      "id": "4659",
+      "gold": "audio_volume_mute",
+      "pred": "audio_volume_mute"
+    },
+    {
+      "id": "4662",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "4667",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "4680",
+      "gold": "weather_query",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "4702",
+      "gold": "audio_volume_up",
+      "pred": "audio_volume_other"
+    },
+    {
+      "id": "4710",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "4776",
+      "gold": "alarm_query",
+      "pred": "alarm_query"
+    },
+    {
+      "id": "4780",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "4798",
+      "gold": "iot_coffee",
+      "pred": "iot_coffee"
+    },
+    {
+      "id": "4803",
+      "gold": "iot_hue_lightchange",
+      "pred": "iot_hue_lightchange"
+    },
+    {
+      "id": "4831",
+      "gold": "audio_volume_up",
+      "pred": "audio_volume_up"
+    },
+    {
+      "id": "4874",
+      "gold": "music_likeness",
+      "pred": "music_likeness"
+    },
+    {
+      "id": "4881",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "4882",
+      "gold": "datetime_query",
+      "pred": "datetime_convert"
+    },
+    {
+      "id": "4896",
+      "gold": "iot_hue_lightdim",
+      "pred": "iot_hue_lightdim"
+    },
+    {
+      "id": "4913",
+      "gold": "general_joke",
+      "pred": "general_joke"
+    },
+    {
+      "id": "4928",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "4930",
+      "gold": "alarm_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "4934",
+      "gold": "takeaway_query",
+      "pred": "takeaway_query"
+    },
+    {
+      "id": "4953",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "4955",
+      "gold": "iot_hue_lightchange",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "4982",
+      "gold": "general_joke",
+      "pred": "general_joke"
+    },
+    {
+      "id": "4985",
+      "gold": "music_likeness",
+      "pred": "music_likeness"
+    },
+    {
+      "id": "4992",
+      "gold": "iot_wemo_off",
+      "pred": "iot_wemo_off"
+    },
+    {
+      "id": "4994",
+      "gold": "audio_volume_mute",
+      "pred": "audio_volume_mute"
+    },
+    {
+      "id": "5006",
+      "gold": "alarm_query",
+      "pred": "alarm_query"
+    },
+    {
+      "id": "5016",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "5037",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "5050",
+      "gold": "iot_wemo_off",
+      "pred": "iot_wemo_off"
+    },
+    {
+      "id": "5074",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "5085",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "5103",
+      "gold": "alarm_remove",
+      "pred": "alarm_remove"
+    },
+    {
+      "id": "5157",
+      "gold": "iot_hue_lightoff",
+      "pred": "iot_hue_lightoff"
+    },
+    {
+      "id": "5160",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "5199",
+      "gold": "music_likeness",
+      "pred": "music_likeness"
+    },
+    {
+      "id": "5225",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "5229",
+      "gold": "music_likeness",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "5270",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "5278",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "5292",
+      "gold": "alarm_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "5297",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "5301",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "5341",
+      "gold": "datetime_query",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "5358",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "5468",
+      "gold": "weather_query",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "5481",
+      "gold": "audio_volume_down",
+      "pred": "audio_volume_down"
+    },
+    {
+      "id": "5497",
+      "gold": "datetime_convert",
+      "pred": "datetime_convert"
+    },
+    {
+      "id": "5525",
+      "gold": "audio_volume_mute",
+      "pred": "audio_volume_mute"
+    },
+    {
+      "id": "5557",
+      "gold": "play_music",
+      "pred": "music_likeness"
+    },
+    {
+      "id": "5568",
+      "gold": "alarm_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "5574",
+      "gold": "iot_hue_lightup",
+      "pred": "iot_hue_lightup"
+    },
+    {
+      "id": "5577",
+      "gold": "weather_query",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "5578",
+      "gold": "weather_query",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "5584",
+      "gold": "iot_hue_lightoff",
+      "pred": "iot_hue_lightoff"
+    },
+    {
+      "id": "5611",
+      "gold": "audio_volume_down",
+      "pred": "audio_volume_down"
+    },
+    {
+      "id": "5614",
+      "gold": "music_query",
+      "pred": "play_radio"
+    },
+    {
+      "id": "5619",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "5635",
+      "gold": "alarm_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "5640",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "5658",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "5661",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "5688",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "5697",
+      "gold": "iot_cleaning",
+      "pred": "iot_cleaning"
+    },
+    {
+      "id": "5722",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "5757",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "5758",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "5774",
+      "gold": "datetime_query",
+      "pred": "datetime_convert"
+    },
+    {
+      "id": "5797",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "5812",
+      "gold": "audio_volume_other",
+      "pred": "audio_volume_other"
+    },
+    {
+      "id": "5837",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "5902",
+      "gold": "alarm_query",
+      "pred": "alarm_query"
+    },
+    {
+      "id": "5911",
+      "gold": "music_settings",
+      "pred": "play_music"
+    },
+    {
+      "id": "5912",
+      "gold": "music_settings",
+      "pred": "music_dislikeness"
+    },
+    {
+      "id": "5917",
+      "gold": "iot_coffee",
+      "pred": "iot_coffee"
+    },
+    {
+      "id": "5952",
+      "gold": "general_joke",
+      "pred": "general_joke"
+    },
+    {
+      "id": "5997",
+      "gold": "datetime_query",
+      "pred": "datetime_convert"
+    },
+    {
+      "id": "6041",
+      "gold": "iot_hue_lightoff",
+      "pred": "iot_hue_lightoff"
+    },
+    {
+      "id": "6045",
+      "gold": "play_music",
+      "pred": "lists_createoradd"
+    },
+    {
+      "id": "6060",
+      "gold": "iot_coffee",
+      "pred": "iot_coffee"
+    },
+    {
+      "id": "6073",
+      "gold": "iot_hue_lightoff",
+      "pred": "iot_hue_lightoff"
+    },
+    {
+      "id": "6074",
+      "gold": "iot_hue_lightoff",
+      "pred": "iot_hue_lightoff"
+    },
+    {
+      "id": "6077",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "6129",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "6147",
+      "gold": "general_joke",
+      "pred": "general_joke"
+    },
+    {
+      "id": "6151",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "6159",
+      "gold": "iot_cleaning",
+      "pred": "iot_cleaning"
+    },
+    {
+      "id": "6172",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "6174",
+      "gold": "iot_hue_lightup",
+      "pred": "iot_hue_lightup"
+    },
+    {
+      "id": "6178",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "6194",
+      "gold": "weather_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "6214",
+      "gold": "general_quirky",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "6221",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6229",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6268",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6301",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6305",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6319",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6366",
+      "gold": "recommendation_locations",
+      "pred": "recommendation_locations"
+    },
+    {
+      "id": "6378",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6402",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6403",
+      "gold": "transport_query",
+      "pred": "transport_query"
+    },
+    {
+      "id": "6410",
+      "gold": "news_query",
+      "pred": "news_query"
+    },
+    {
+      "id": "6439",
+      "gold": "general_quirky",
+      "pred": "music_query"
+    },
+    {
+      "id": "6457",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6469",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6485",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6495",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6506",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6515",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6516",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6533",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6550",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6557",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6561",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6568",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6575",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6596",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6617",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6623",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6643",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6646",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6652",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6663",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6670",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "6732",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "6755",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "6774",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "6801",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "6815",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "6860",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "6865",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "6878",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "6897",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "6901",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "6909",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "6918",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "6926",
+      "gold": "calendar_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "6958",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "6967",
+      "gold": "calendar_query",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "6973",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "7014",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "7061",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "7080",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "7100",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "7111",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "7113",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "7117",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "7152",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "7194",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7196",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "7216",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "7219",
+      "gold": "calendar_query",
+      "pred": "alarm_query"
+    },
+    {
+      "id": "7232",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "7257",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7262",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7266",
+      "gold": "calendar_query",
+      "pred": "lists_query"
+    },
+    {
+      "id": "7278",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7289",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "7293",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7314",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "7353",
+      "gold": "email_query",
+      "pred": "weather_query"
+    },
+    {
+      "id": "7449",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7450",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7455",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7461",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7500",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "7502",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "7503",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "7524",
+      "gold": "calendar_query",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "7542",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7549",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7557",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7565",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7583",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7596",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7609",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "7662",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "7664",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7718",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7730",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7768",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7817",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "7820",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "7836",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "7844",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "7863",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7876",
+      "gold": "news_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "7878",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "7890",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "7892",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "7916",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7918",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7922",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "7970",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "7980",
+      "gold": "calendar_set",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "7993",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "8005",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "8029",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "8055",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "8058",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "8125",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "8126",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "8129",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "8140",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "8148",
+      "gold": "calendar_query",
+      "pred": "alarm_query"
+    },
+    {
+      "id": "8150",
+      "gold": "calendar_query",
+      "pred": "alarm_query"
+    },
+    {
+      "id": "8188",
+      "gold": "calendar_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "8204",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "8230",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "8248",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "8269",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "8276",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "8289",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "8294",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "8300",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "8320",
+      "gold": "general_quirky",
+      "pred": "recommendation_events"
+    },
+    {
+      "id": "8347",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "8358",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "8366",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "8394",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "8410",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "8413",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "8431",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "8436",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "8461",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "8474",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "8496",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "8516",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "8525",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "8535",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "8539",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "8585",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "8694",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "8730",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "8732",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "8765",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "8766",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "8767",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "8769",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "8782",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "8868",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "8882",
+      "gold": "alarm_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "8900",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "8904",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "8906",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "8914",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "8978",
+      "gold": "calendar_set",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "8985",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "9015",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "9019",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "9030",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "9035",
+      "gold": "calendar_query",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "9059",
+      "gold": "calendar_set",
+      "pred": "alarm_set"
+    },
+    {
+      "id": "9074",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "9103",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "9107",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "9112",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "9121",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "9137",
+      "gold": "calendar_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "9153",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "9175",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "9193",
+      "gold": "calendar_set",
+      "pred": "calendar_set"
+    },
+    {
+      "id": "9197",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "9198",
+      "gold": "calendar_query",
+      "pred": "lists_query"
+    },
+    {
+      "id": "9204",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9212",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9225",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9250",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9263",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9269",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9270",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9291",
+      "gold": "play_radio",
+      "pred": "play_music"
+    },
+    {
+      "id": "9327",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9330",
+      "gold": "play_radio",
+      "pred": "play_music"
+    },
+    {
+      "id": "9362",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9402",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9457",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "9460",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "9494",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9506",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9519",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9520",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9542",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9554",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9562",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9568",
+      "gold": "play_radio",
+      "pred": "play_music"
+    },
+    {
+      "id": "9569",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9594",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9601",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9617",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9629",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9632",
+      "gold": "play_radio",
+      "pred": "play_radio"
+    },
+    {
+      "id": "9651",
+      "gold": "play_radio",
+      "pred": "play_music"
+    },
+    {
+      "id": "9669",
+      "gold": "play_audiobook",
+      "pred": "play_music"
+    },
+    {
+      "id": "9674",
+      "gold": "play_audiobook",
+      "pred": "play_audiobook"
+    },
+    {
+      "id": "9678",
+      "gold": "play_audiobook",
+      "pred": "play_audiobook"
+    },
+    {
+      "id": "9694",
+      "gold": "play_audiobook",
+      "pred": "play_audiobook"
+    },
+    {
+      "id": "9706",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "9720",
+      "gold": "play_audiobook",
+      "pred": "play_audiobook"
+    },
+    {
+      "id": "9732",
+      "gold": "play_audiobook",
+      "pred": "play_audiobook"
+    },
+    {
+      "id": "9760",
+      "gold": "play_audiobook",
+      "pred": "play_music"
+    },
+    {
+      "id": "9761",
+      "gold": "play_audiobook",
+      "pred": "play_music"
+    },
+    {
+      "id": "9795",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "9812",
+      "gold": "play_audiobook",
+      "pred": "play_audiobook"
+    },
+    {
+      "id": "9844",
+      "gold": "play_audiobook",
+      "pred": "play_audiobook"
+    },
+    {
+      "id": "9857",
+      "gold": "play_audiobook",
+      "pred": "play_audiobook"
+    },
+    {
+      "id": "9878",
+      "gold": "play_audiobook",
+      "pred": "play_audiobook"
+    },
+    {
+      "id": "9881",
+      "gold": "play_audiobook",
+      "pred": "play_audiobook"
+    },
+    {
+      "id": "9895",
+      "gold": "play_audiobook",
+      "pred": "play_audiobook"
+    },
+    {
+      "id": "9896",
+      "gold": "play_audiobook",
+      "pred": "play_audiobook"
+    },
+    {
+      "id": "9909",
+      "gold": "play_audiobook",
+      "pred": "play_audiobook"
+    },
+    {
+      "id": "9912",
+      "gold": "cooking_recipe",
+      "pred": "cooking_recipe"
+    },
+    {
+      "id": "9924",
+      "gold": "cooking_recipe",
+      "pred": "cooking_query"
+    },
+    {
+      "id": "9930",
+      "gold": "cooking_recipe",
+      "pred": "cooking_recipe"
+    },
+    {
+      "id": "9942",
+      "gold": "cooking_recipe",
+      "pred": "cooking_recipe"
+    },
+    {
+      "id": "9943",
+      "gold": "cooking_recipe",
+      "pred": "cooking_recipe"
+    },
+    {
+      "id": "9966",
+      "gold": "cooking_recipe",
+      "pred": "cooking_recipe"
+    },
+    {
+      "id": "10023",
+      "gold": "cooking_recipe",
+      "pred": "cooking_recipe"
+    },
+    {
+      "id": "10031",
+      "gold": "cooking_recipe",
+      "pred": "cooking_query"
+    },
+    {
+      "id": "10038",
+      "gold": "cooking_recipe",
+      "pred": "cooking_query"
+    },
+    {
+      "id": "10048",
+      "gold": "cooking_recipe",
+      "pred": "cooking_recipe"
+    },
+    {
+      "id": "10061",
+      "gold": "cooking_recipe",
+      "pred": "cooking_query"
+    },
+    {
+      "id": "10072",
+      "gold": "cooking_recipe",
+      "pred": "cooking_recipe"
+    },
+    {
+      "id": "10078",
+      "gold": "cooking_recipe",
+      "pred": "cooking_query"
+    },
+    {
+      "id": "10105",
+      "gold": "cooking_recipe",
+      "pred": "cooking_recipe"
+    },
+    {
+      "id": "10125",
+      "gold": "cooking_recipe",
+      "pred": "cooking_query"
+    },
+    {
+      "id": "10150",
+      "gold": "cooking_recipe",
+      "pred": "cooking_recipe"
+    },
+    {
+      "id": "10164",
+      "gold": "cooking_recipe",
+      "pred": "cooking_recipe"
+    },
+    {
+      "id": "10171",
+      "gold": "cooking_recipe",
+      "pred": "cooking_query"
+    },
+    {
+      "id": "10197",
+      "gold": "cooking_recipe",
+      "pred": "cooking_query"
+    },
+    {
+      "id": "10206",
+      "gold": "cooking_recipe",
+      "pred": "cooking_query"
+    },
+    {
+      "id": "10256",
+      "gold": "play_game",
+      "pred": "play_game"
+    },
+    {
+      "id": "10276",
+      "gold": "play_game",
+      "pred": "play_game"
+    },
+    {
+      "id": "10288",
+      "gold": "play_game",
+      "pred": "play_game"
+    },
+    {
+      "id": "10292",
+      "gold": "play_game",
+      "pred": "play_game"
+    },
+    {
+      "id": "10302",
+      "gold": "play_game",
+      "pred": "play_game"
+    },
+    {
+      "id": "10321",
+      "gold": "play_game",
+      "pred": "play_game"
+    },
+    {
+      "id": "10353",
+      "gold": "play_game",
+      "pred": "play_game"
+    },
+    {
+      "id": "10366",
+      "gold": "play_game",
+      "pred": "play_game"
+    },
+    {
+      "id": "10399",
+      "gold": "play_game",
+      "pred": "play_game"
+    },
+    {
+      "id": "10403",
+      "gold": "play_game",
+      "pred": "play_game"
+    },
+    {
+      "id": "10406",
+      "gold": "play_game",
+      "pred": "play_game"
+    },
+    {
+      "id": "10430",
+      "gold": "lists_remove",
+      "pred": "lists_remove"
+    },
+    {
+      "id": "10440",
+      "gold": "lists_query",
+      "pred": "lists_query"
+    },
+    {
+      "id": "10444",
+      "gold": "lists_remove",
+      "pred": "lists_remove"
+    },
+    {
+      "id": "10501",
+      "gold": "lists_createoradd",
+      "pred": "lists_createoradd"
+    },
+    {
+      "id": "10523",
+      "gold": "lists_remove",
+      "pred": "lists_remove"
+    },
+    {
+      "id": "10538",
+      "gold": "lists_query",
+      "pred": "lists_query"
+    },
+    {
+      "id": "10563",
+      "gold": "lists_createoradd",
+      "pred": "lists_createoradd"
+    },
+    {
+      "id": "10571",
+      "gold": "lists_query",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "10579",
+      "gold": "lists_remove",
+      "pred": "lists_remove"
+    },
+    {
+      "id": "10590",
+      "gold": "lists_remove",
+      "pred": "lists_remove"
+    },
+    {
+      "id": "10608",
+      "gold": "lists_createoradd",
+      "pred": "lists_query"
+    },
+    {
+      "id": "10636",
+      "gold": "lists_createoradd",
+      "pred": "lists_createoradd"
+    },
+    {
+      "id": "10673",
+      "gold": "lists_remove",
+      "pred": "lists_remove"
+    },
+    {
+      "id": "10674",
+      "gold": "lists_remove",
+      "pred": "lists_remove"
+    },
+    {
+      "id": "10678",
+      "gold": "lists_createoradd",
+      "pred": "lists_createoradd"
+    },
+    {
+      "id": "10712",
+      "gold": "lists_createoradd",
+      "pred": "lists_createoradd"
+    },
+    {
+      "id": "10718",
+      "gold": "lists_remove",
+      "pred": "lists_remove"
+    },
+    {
+      "id": "10731",
+      "gold": "lists_query",
+      "pred": "lists_query"
+    },
+    {
+      "id": "10738",
+      "gold": "lists_createoradd",
+      "pred": "lists_createoradd"
+    },
+    {
+      "id": "10757",
+      "gold": "lists_query",
+      "pred": "lists_query"
+    },
+    {
+      "id": "10760",
+      "gold": "lists_query",
+      "pred": "lists_query"
+    },
+    {
+      "id": "10770",
+      "gold": "lists_remove",
+      "pred": "lists_remove"
+    },
+    {
+      "id": "10772",
+      "gold": "calendar_remove",
+      "pred": "calendar_remove"
+    },
+    {
+      "id": "10786",
+      "gold": "lists_remove",
+      "pred": "lists_remove"
+    },
+    {
+      "id": "10792",
+      "gold": "lists_createoradd",
+      "pred": "lists_createoradd"
+    },
+    {
+      "id": "10805",
+      "gold": "lists_query",
+      "pred": "lists_query"
+    },
+    {
+      "id": "10808",
+      "gold": "lists_remove",
+      "pred": "lists_remove"
+    },
+    {
+      "id": "10815",
+      "gold": "lists_createoradd",
+      "pred": "lists_createoradd"
+    },
+    {
+      "id": "10827",
+      "gold": "lists_remove",
+      "pred": "lists_remove"
+    },
+    {
+      "id": "10828",
+      "gold": "lists_remove",
+      "pred": "lists_remove"
+    },
+    {
+      "id": "10851",
+      "gold": "lists_query",
+      "pred": "lists_query"
+    },
+    {
+      "id": "10855",
+      "gold": "lists_query",
+      "pred": "lists_query"
+    },
+    {
+      "id": "10858",
+      "gold": "lists_createoradd",
+      "pred": "lists_createoradd"
+    },
+    {
+      "id": "10893",
+      "gold": "lists_createoradd",
+      "pred": "lists_createoradd"
+    },
+    {
+      "id": "10898",
+      "gold": "lists_createoradd",
+      "pred": "lists_createoradd"
+    },
+    {
+      "id": "10909",
+      "gold": "lists_query",
+      "pred": "lists_query"
+    },
+    {
+      "id": "10927",
+      "gold": "lists_query",
+      "pred": "lists_query"
+    },
+    {
+      "id": "10954",
+      "gold": "lists_query",
+      "pred": "lists_query"
+    },
+    {
+      "id": "10979",
+      "gold": "lists_query",
+      "pred": "lists_query"
+    },
+    {
+      "id": "10981",
+      "gold": "lists_query",
+      "pred": "lists_query"
+    },
+    {
+      "id": "11053",
+      "gold": "lists_remove",
+      "pred": "lists_remove"
+    },
+    {
+      "id": "11067",
+      "gold": "lists_createoradd",
+      "pred": "lists_createoradd"
+    },
+    {
+      "id": "11085",
+      "gold": "lists_remove",
+      "pred": "lists_remove"
+    },
+    {
+      "id": "11098",
+      "gold": "lists_remove",
+      "pred": "lists_remove"
+    },
+    {
+      "id": "11146",
+      "gold": "lists_createoradd",
+      "pred": "email_addcontact"
+    },
+    {
+      "id": "11166",
+      "gold": "lists_query",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "11174",
+      "gold": "lists_query",
+      "pred": "lists_query"
+    },
+    {
+      "id": "11177",
+      "gold": "lists_createoradd",
+      "pred": "lists_createoradd"
+    },
+    {
+      "id": "11238",
+      "gold": "lists_createoradd",
+      "pred": "lists_createoradd"
+    },
+    {
+      "id": "11259",
+      "gold": "play_podcasts",
+      "pred": "play_podcasts"
+    },
+    {
+      "id": "11267",
+      "gold": "play_podcasts",
+      "pred": "play_podcasts"
+    },
+    {
+      "id": "11272",
+      "gold": "play_podcasts",
+      "pred": "play_music"
+    },
+    {
+      "id": "11286",
+      "gold": "play_podcasts",
+      "pred": "play_podcasts"
+    },
+    {
+      "id": "11296",
+      "gold": "play_podcasts",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "11302",
+      "gold": "play_podcasts",
+      "pred": "play_podcasts"
+    },
+    {
+      "id": "11331",
+      "gold": "play_podcasts",
+      "pred": "play_podcasts"
+    },
+    {
+      "id": "11335",
+      "gold": "play_music",
+      "pred": "play_music"
+    },
+    {
+      "id": "11340",
+      "gold": "play_podcasts",
+      "pred": "play_podcasts"
+    },
+    {
+      "id": "11341",
+      "gold": "play_podcasts",
+      "pred": "play_podcasts"
+    },
+    {
+      "id": "11366",
+      "gold": "play_podcasts",
+      "pred": "play_podcasts"
+    },
+    {
+      "id": "11409",
+      "gold": "play_podcasts",
+      "pred": "play_podcasts"
+    },
+    {
+      "id": "11423",
+      "gold": "play_podcasts",
+      "pred": "play_podcasts"
+    },
+    {
+      "id": "11426",
+      "gold": "lists_query",
+      "pred": "lists_query"
+    },
+    {
+      "id": "11437",
+      "gold": "play_podcasts",
+      "pred": "play_podcasts"
+    },
+    {
+      "id": "11451",
+      "gold": "play_podcasts",
+      "pred": "play_podcasts"
+    },
+    {
+      "id": "11460",
+      "gold": "play_podcasts",
+      "pred": "play_podcasts"
+    },
+    {
+      "id": "11474",
+      "gold": "play_podcasts",
+      "pred": "play_podcasts"
+    },
+    {
+      "id": "11476",
+      "gold": "play_podcasts",
+      "pred": "play_podcasts"
+    },
+    {
+      "id": "11505",
+      "gold": "play_podcasts",
+      "pred": "play_podcasts"
+    },
+    {
+      "id": "11525",
+      "gold": "play_podcasts",
+      "pred": "play_podcasts"
+    },
+    {
+      "id": "11536",
+      "gold": "play_podcasts",
+      "pred": "lists_createoradd"
+    },
+    {
+      "id": "11563",
+      "gold": "recommendation_events",
+      "pred": "recommendation_events"
+    },
+    {
+      "id": "11585",
+      "gold": "recommendation_events",
+      "pred": "recommendation_events"
+    },
+    {
+      "id": "11610",
+      "gold": "recommendation_events",
+      "pred": "recommendation_events"
+    },
+    {
+      "id": "11612",
+      "gold": "recommendation_events",
+      "pred": "recommendation_events"
+    },
+    {
+      "id": "11616",
+      "gold": "recommendation_events",
+      "pred": "recommendation_events"
+    },
+    {
+      "id": "11634",
+      "gold": "recommendation_movies",
+      "pred": "recommendation_movies"
+    },
+    {
+      "id": "11636",
+      "gold": "recommendation_movies",
+      "pred": "recommendation_movies"
+    },
+    {
+      "id": "11650",
+      "gold": "recommendation_events",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "11678",
+      "gold": "recommendation_locations",
+      "pred": "recommendation_locations"
+    },
+    {
+      "id": "11681",
+      "gold": "recommendation_events",
+      "pred": "recommendation_events"
+    },
+    {
+      "id": "11695",
+      "gold": "recommendation_movies",
+      "pred": "recommendation_movies"
+    },
+    {
+      "id": "11705",
+      "gold": "recommendation_events",
+      "pred": "recommendation_events"
+    },
+    {
+      "id": "11733",
+      "gold": "recommendation_movies",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "11744",
+      "gold": "recommendation_movies",
+      "pred": "recommendation_movies"
+    },
+    {
+      "id": "11767",
+      "gold": "recommendation_events",
+      "pred": "recommendation_events"
+    },
+    {
+      "id": "11773",
+      "gold": "recommendation_movies",
+      "pred": "recommendation_movies"
+    },
+    {
+      "id": "11841",
+      "gold": "recommendation_events",
+      "pred": "recommendation_events"
+    },
+    {
+      "id": "11845",
+      "gold": "recommendation_events",
+      "pred": "recommendation_events"
+    },
+    {
+      "id": "11860",
+      "gold": "recommendation_events",
+      "pred": "recommendation_events"
+    },
+    {
+      "id": "11861",
+      "gold": "recommendation_movies",
+      "pred": "recommendation_movies"
+    },
+    {
+      "id": "11862",
+      "gold": "recommendation_movies",
+      "pred": "recommendation_movies"
+    },
+    {
+      "id": "11867",
+      "gold": "recommendation_events",
+      "pred": "recommendation_events"
+    },
+    {
+      "id": "11871",
+      "gold": "recommendation_movies",
+      "pred": "recommendation_movies"
+    },
+    {
+      "id": "11905",
+      "gold": "recommendation_events",
+      "pred": "recommendation_events"
+    },
+    {
+      "id": "11914",
+      "gold": "iot_coffee",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "11915",
+      "gold": "iot_coffee",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "11942",
+      "gold": "recommendation_locations",
+      "pred": "recommendation_locations"
+    },
+    {
+      "id": "12020",
+      "gold": "recommendation_locations",
+      "pred": "recommendation_locations"
+    },
+    {
+      "id": "12054",
+      "gold": "recommendation_events",
+      "pred": "recommendation_events"
+    },
+    {
+      "id": "12070",
+      "gold": "recommendation_events",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "12073",
+      "gold": "recommendation_events",
+      "pred": "recommendation_events"
+    },
+    {
+      "id": "12121",
+      "gold": "transport_taxi",
+      "pred": "transport_taxi"
+    },
+    {
+      "id": "12150",
+      "gold": "transport_ticket",
+      "pred": "transport_ticket"
+    },
+    {
+      "id": "12159",
+      "gold": "transport_taxi",
+      "pred": "transport_taxi"
+    },
+    {
+      "id": "12161",
+      "gold": "transport_taxi",
+      "pred": "transport_taxi"
+    },
+    {
+      "id": "12166",
+      "gold": "transport_ticket",
+      "pred": "transport_ticket"
+    },
+    {
+      "id": "12182",
+      "gold": "transport_traffic",
+      "pred": "transport_traffic"
+    },
+    {
+      "id": "12189",
+      "gold": "transport_query",
+      "pred": "transport_query"
+    },
+    {
+      "id": "12245",
+      "gold": "transport_query",
+      "pred": "transport_query"
+    },
+    {
+      "id": "12248",
+      "gold": "transport_taxi",
+      "pred": "transport_taxi"
+    },
+    {
+      "id": "12252",
+      "gold": "transport_query",
+      "pred": "transport_query"
+    },
+    {
+      "id": "12281",
+      "gold": "transport_ticket",
+      "pred": "transport_ticket"
+    },
+    {
+      "id": "12308",
+      "gold": "transport_ticket",
+      "pred": "transport_ticket"
+    },
+    {
+      "id": "12310",
+      "gold": "transport_query",
+      "pred": "transport_query"
+    },
+    {
+      "id": "12329",
+      "gold": "transport_taxi",
+      "pred": "transport_taxi"
+    },
+    {
+      "id": "12354",
+      "gold": "transport_query",
+      "pred": "transport_query"
+    },
+    {
+      "id": "12377",
+      "gold": "transport_taxi",
+      "pred": "transport_taxi"
+    },
+    {
+      "id": "12402",
+      "gold": "transport_query",
+      "pred": "transport_query"
+    },
+    {
+      "id": "12430",
+      "gold": "transport_query",
+      "pred": "transport_query"
+    },
+    {
+      "id": "12446",
+      "gold": "transport_query",
+      "pred": "transport_query"
+    },
+    {
+      "id": "12453",
+      "gold": "transport_ticket",
+      "pred": "transport_ticket"
+    },
+    {
+      "id": "12468",
+      "gold": "transport_ticket",
+      "pred": "transport_query"
+    },
+    {
+      "id": "12469",
+      "gold": "transport_ticket",
+      "pred": "transport_ticket"
+    },
+    {
+      "id": "12473",
+      "gold": "transport_query",
+      "pred": "transport_query"
+    },
+    {
+      "id": "12532",
+      "gold": "transport_query",
+      "pred": "transport_query"
+    },
+    {
+      "id": "12536",
+      "gold": "transport_ticket",
+      "pred": "transport_ticket"
+    },
+    {
+      "id": "12558",
+      "gold": "transport_taxi",
+      "pred": "transport_taxi"
+    },
+    {
+      "id": "12582",
+      "gold": "transport_query",
+      "pred": "transport_query"
+    },
+    {
+      "id": "12607",
+      "gold": "transport_ticket",
+      "pred": "transport_ticket"
+    },
+    {
+      "id": "12608",
+      "gold": "transport_taxi",
+      "pred": "transport_taxi"
+    },
+    {
+      "id": "12623",
+      "gold": "transport_query",
+      "pred": "transport_query"
+    },
+    {
+      "id": "12629",
+      "gold": "transport_query",
+      "pred": "transport_query"
+    },
+    {
+      "id": "12710",
+      "gold": "transport_taxi",
+      "pred": "transport_taxi"
+    },
+    {
+      "id": "12716",
+      "gold": "transport_taxi",
+      "pred": "transport_taxi"
+    },
+    {
+      "id": "12722",
+      "gold": "transport_ticket",
+      "pred": "transport_ticket"
+    },
+    {
+      "id": "12724",
+      "gold": "transport_ticket",
+      "pred": "transport_ticket"
+    },
+    {
+      "id": "12745",
+      "gold": "transport_taxi",
+      "pred": "transport_taxi"
+    },
+    {
+      "id": "12759",
+      "gold": "transport_query",
+      "pred": "transport_query"
+    },
+    {
+      "id": "12813",
+      "gold": "transport_ticket",
+      "pred": "transport_ticket"
+    },
+    {
+      "id": "12814",
+      "gold": "transport_ticket",
+      "pred": "transport_ticket"
+    },
+    {
+      "id": "12846",
+      "gold": "transport_ticket",
+      "pred": "transport_ticket"
+    },
+    {
+      "id": "12856",
+      "gold": "transport_query",
+      "pred": "transport_query"
+    },
+    {
+      "id": "12869",
+      "gold": "transport_traffic",
+      "pred": "transport_traffic"
+    },
+    {
+      "id": "12873",
+      "gold": "transport_ticket",
+      "pred": "transport_ticket"
+    },
+    {
+      "id": "12932",
+      "gold": "transport_query",
+      "pred": "transport_query"
+    },
+    {
+      "id": "12951",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "12957",
+      "gold": "qa_definition",
+      "pred": "qa_definition"
+    },
+    {
+      "id": "12972",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "12999",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "13077",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "13083",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "13102",
+      "gold": "qa_maths",
+      "pred": "qa_maths"
+    },
+    {
+      "id": "13115",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "13122",
+      "gold": "qa_maths",
+      "pred": "qa_maths"
+    },
+    {
+      "id": "13140",
+      "gold": "qa_definition",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "13150",
+      "gold": "general_quirky",
+      "pred": "cooking_query"
+    },
+    {
+      "id": "13154",
+      "gold": "qa_factoid",
+      "pred": "email_querycontact"
+    },
+    {
+      "id": "13175",
+      "gold": "general_quirky",
+      "pred": "social_query"
+    },
+    {
+      "id": "13177",
+      "gold": "calendar_set",
+      "pred": "lists_createoradd"
+    },
+    {
+      "id": "13178",
+      "gold": "calendar_set",
+      "pred": "lists_createoradd"
+    },
+    {
+      "id": "13186",
+      "gold": "general_quirky",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "13223",
+      "gold": "general_quirky",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "13255",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "13288",
+      "gold": "qa_definition",
+      "pred": "qa_definition"
+    },
+    {
+      "id": "13303",
+      "gold": "general_quirky",
+      "pred": "cooking_query"
+    },
+    {
+      "id": "13312",
+      "gold": "qa_maths",
+      "pred": "qa_maths"
+    },
+    {
+      "id": "13318",
+      "gold": "recommendation_locations",
+      "pred": "recommendation_locations"
+    },
+    {
+      "id": "13340",
+      "gold": "general_quirky",
+      "pred": "qa_maths"
+    },
+    {
+      "id": "13346",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "13370",
+      "gold": "qa_maths",
+      "pred": "qa_maths"
+    },
+    {
+      "id": "13372",
+      "gold": "general_quirky",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "13383",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "13412",
+      "gold": "qa_maths",
+      "pred": "qa_maths"
+    },
+    {
+      "id": "13451",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "13459",
+      "gold": "qa_maths",
+      "pred": "qa_maths"
+    },
+    {
+      "id": "13464",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "13491",
+      "gold": "general_quirky",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "13494",
+      "gold": "qa_definition",
+      "pred": "qa_definition"
+    },
+    {
+      "id": "13506",
+      "gold": "datetime_query",
+      "pred": "datetime_query"
+    },
+    {
+      "id": "13524",
+      "gold": "general_quirky",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "13547",
+      "gold": "general_quirky",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "13580",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "13591",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "13604",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "13625",
+      "gold": "qa_definition",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "13666",
+      "gold": "qa_currency",
+      "pred": "qa_currency"
+    },
+    {
+      "id": "13681",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "13683",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "13684",
+      "gold": "qa_currency",
+      "pred": "qa_currency"
+    },
+    {
+      "id": "13705",
+      "gold": "qa_definition",
+      "pred": "qa_definition"
+    },
+    {
+      "id": "13717",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "13741",
+      "gold": "qa_currency",
+      "pred": "qa_currency"
+    },
+    {
+      "id": "13761",
+      "gold": "qa_factoid",
+      "pred": "qa_definition"
+    },
+    {
+      "id": "13777",
+      "gold": "qa_definition",
+      "pred": "qa_definition"
+    },
+    {
+      "id": "13819",
+      "gold": "qa_stock",
+      "pred": "qa_stock"
+    },
+    {
+      "id": "13858",
+      "gold": "qa_stock",
+      "pred": "qa_stock"
+    },
+    {
+      "id": "13881",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "13888",
+      "gold": "qa_factoid",
+      "pred": "weather_query"
+    },
+    {
+      "id": "13908",
+      "gold": "qa_definition",
+      "pred": "qa_definition"
+    },
+    {
+      "id": "13982",
+      "gold": "qa_currency",
+      "pred": "qa_currency"
+    },
+    {
+      "id": "13984",
+      "gold": "qa_definition",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "14000",
+      "gold": "qa_definition",
+      "pred": "qa_definition"
+    },
+    {
+      "id": "14011",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14038",
+      "gold": "qa_factoid",
+      "pred": "recommendation_locations"
+    },
+    {
+      "id": "14083",
+      "gold": "qa_factoid",
+      "pred": "recommendation_locations"
+    },
+    {
+      "id": "14115",
+      "gold": "qa_definition",
+      "pred": "qa_definition"
+    },
+    {
+      "id": "14117",
+      "gold": "qa_factoid",
+      "pred": "recommendation_locations"
+    },
+    {
+      "id": "14138",
+      "gold": "qa_definition",
+      "pred": "qa_definition"
+    },
+    {
+      "id": "14142",
+      "gold": "qa_currency",
+      "pred": "qa_currency"
+    },
+    {
+      "id": "14154",
+      "gold": "qa_factoid",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "14163",
+      "gold": "qa_factoid",
+      "pred": "recommendation_locations"
+    },
+    {
+      "id": "14170",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14189",
+      "gold": "qa_stock",
+      "pred": "qa_stock"
+    },
+    {
+      "id": "14190",
+      "gold": "qa_stock",
+      "pred": "qa_stock"
+    },
+    {
+      "id": "14228",
+      "gold": "qa_currency",
+      "pred": "qa_currency"
+    },
+    {
+      "id": "14229",
+      "gold": "qa_factoid",
+      "pred": "recommendation_movies"
+    },
+    {
+      "id": "14241",
+      "gold": "qa_currency",
+      "pred": "qa_currency"
+    },
+    {
+      "id": "14243",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14253",
+      "gold": "qa_stock",
+      "pred": "qa_stock"
+    },
+    {
+      "id": "14268",
+      "gold": "qa_maths",
+      "pred": "qa_maths"
+    },
+    {
+      "id": "14272",
+      "gold": "qa_definition",
+      "pred": "qa_definition"
+    },
+    {
+      "id": "14317",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14323",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14347",
+      "gold": "qa_definition",
+      "pred": "qa_definition"
+    },
+    {
+      "id": "14348",
+      "gold": "general_quirky",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14367",
+      "gold": "general_quirky",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14378",
+      "gold": "qa_definition",
+      "pred": "qa_definition"
+    },
+    {
+      "id": "14382",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14414",
+      "gold": "qa_definition",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14449",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14453",
+      "gold": "qa_currency",
+      "pred": "qa_currency"
+    },
+    {
+      "id": "14457",
+      "gold": "qa_factoid",
+      "pred": "transport_query"
+    },
+    {
+      "id": "14481",
+      "gold": "general_quirky",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14490",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14498",
+      "gold": "qa_definition",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14504",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14505",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14508",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14530",
+      "gold": "qa_currency",
+      "pred": "qa_currency"
+    },
+    {
+      "id": "14549",
+      "gold": "lists_createoradd",
+      "pred": "lists_createoradd"
+    },
+    {
+      "id": "14553",
+      "gold": "general_quirky",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14567",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14592",
+      "gold": "qa_definition",
+      "pred": "qa_definition"
+    },
+    {
+      "id": "14601",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14615",
+      "gold": "qa_maths",
+      "pred": "qa_maths"
+    },
+    {
+      "id": "14620",
+      "gold": "qa_currency",
+      "pred": "qa_currency"
+    },
+    {
+      "id": "14684",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14742",
+      "gold": "qa_currency",
+      "pred": "qa_currency"
+    },
+    {
+      "id": "14746",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14757",
+      "gold": "qa_maths",
+      "pred": "qa_maths"
+    },
+    {
+      "id": "14761",
+      "gold": "qa_definition",
+      "pred": "qa_definition"
+    },
+    {
+      "id": "14787",
+      "gold": "qa_factoid",
+      "pred": "qa_definition"
+    },
+    {
+      "id": "14791",
+      "gold": "qa_factoid",
+      "pred": "qa_definition"
+    },
+    {
+      "id": "14794",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14820",
+      "gold": "qa_stock",
+      "pred": "qa_stock"
+    },
+    {
+      "id": "14822",
+      "gold": "qa_factoid",
+      "pred": "qa_maths"
+    },
+    {
+      "id": "14838",
+      "gold": "qa_factoid",
+      "pred": "qa_definition"
+    },
+    {
+      "id": "14877",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14879",
+      "gold": "qa_definition",
+      "pred": "qa_definition"
+    },
+    {
+      "id": "14884",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14889",
+      "gold": "qa_definition",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "14912",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14917",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "14926",
+      "gold": "qa_stock",
+      "pred": "qa_stock"
+    },
+    {
+      "id": "14928",
+      "gold": "qa_currency",
+      "pred": "qa_currency"
+    },
+    {
+      "id": "14994",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "15055",
+      "gold": "qa_factoid",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "15113",
+      "gold": "general_quirky",
+      "pred": "qa_factoid"
+    },
+    {
+      "id": "15133",
+      "gold": "qa_stock",
+      "pred": "qa_stock"
+    },
+    {
+      "id": "15181",
+      "gold": "social_query",
+      "pred": "social_query"
+    },
+    {
+      "id": "15186",
+      "gold": "social_post",
+      "pred": "general_greet"
+    },
+    {
+      "id": "15187",
+      "gold": "social_post",
+      "pred": "social_post"
+    },
+    {
+      "id": "15199",
+      "gold": "social_query",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "15203",
+      "gold": "social_query",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "15225",
+      "gold": "social_query",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "15271",
+      "gold": "social_post",
+      "pred": "social_post"
+    },
+    {
+      "id": "15304",
+      "gold": "social_query",
+      "pred": "social_query"
+    },
+    {
+      "id": "15305",
+      "gold": "calendar_query",
+      "pred": "social_query"
+    },
+    {
+      "id": "15318",
+      "gold": "social_post",
+      "pred": "social_post"
+    },
+    {
+      "id": "15321",
+      "gold": "social_query",
+      "pred": "social_query"
+    },
+    {
+      "id": "15348",
+      "gold": "social_query",
+      "pred": "social_query"
+    },
+    {
+      "id": "15364",
+      "gold": "social_post",
+      "pred": "social_post"
+    },
+    {
+      "id": "15387",
+      "gold": "social_post",
+      "pred": "social_post"
+    },
+    {
+      "id": "15399",
+      "gold": "social_post",
+      "pred": "social_post"
+    },
+    {
+      "id": "15413",
+      "gold": "social_post",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "15448",
+      "gold": "social_post",
+      "pred": "social_post"
+    },
+    {
+      "id": "15467",
+      "gold": "social_post",
+      "pred": "social_post"
+    },
+    {
+      "id": "15488",
+      "gold": "social_post",
+      "pred": "social_post"
+    },
+    {
+      "id": "15503",
+      "gold": "social_post",
+      "pred": "social_post"
+    },
+    {
+      "id": "15513",
+      "gold": "social_query",
+      "pred": "social_query"
+    },
+    {
+      "id": "15553",
+      "gold": "social_post",
+      "pred": "social_post"
+    },
+    {
+      "id": "15554",
+      "gold": "social_post",
+      "pred": "social_post"
+    },
+    {
+      "id": "15557",
+      "gold": "social_post",
+      "pred": "social_post"
+    },
+    {
+      "id": "15587",
+      "gold": "social_post",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "15635",
+      "gold": "social_post",
+      "pred": "social_post"
+    },
+    {
+      "id": "15647",
+      "gold": "social_post",
+      "pred": "social_post"
+    },
+    {
+      "id": "15655",
+      "gold": "social_post",
+      "pred": "social_post"
+    },
+    {
+      "id": "15672",
+      "gold": "social_post",
+      "pred": "social_post"
+    },
+    {
+      "id": "15686",
+      "gold": "social_post",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "15707",
+      "gold": "social_post",
+      "pred": "social_post"
+    },
+    {
+      "id": "15723",
+      "gold": "social_post",
+      "pred": "general_quirky"
+    },
+    {
+      "id": "15731",
+      "gold": "social_post",
+      "pred": "social_post"
+    },
+    {
+      "id": "15736",
+      "gold": "social_post",
+      "pred": "social_post"
+    },
+    {
+      "id": "15747",
+      "gold": "email_addcontact",
+      "pred": "email_addcontact"
+    },
+    {
+      "id": "15756",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "15765",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "15792",
+      "gold": "calendar_query",
+      "pred": "calendar_query"
+    },
+    {
+      "id": "15796",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "15857",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "15957",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "15966",
+      "gold": "email_query",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "15968",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "15970",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "15982",
+      "gold": "email_querycontact",
+      "pred": "email_querycontact"
+    },
+    {
+      "id": "15983",
+      "gold": "email_querycontact",
+      "pred": "email_querycontact"
+    },
+    {
+      "id": "16048",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16050",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16052",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16061",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16082",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "16120",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "16131",
+      "gold": "email_sendemail",
+      "pred": "email_addcontact"
+    },
+    {
+      "id": "16148",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "16158",
+      "gold": "email_addcontact",
+      "pred": "email_query"
+    },
+    {
+      "id": "16162",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "16166",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "16178",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16221",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "16225",
+      "gold": "email_addcontact",
+      "pred": "email_querycontact"
+    },
+    {
+      "id": "16263",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16318",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "16320",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "16361",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16373",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16376",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "16385",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16401",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "16402",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "16413",
+      "gold": "email_query",
+      "pred": "email_querycontact"
+    },
+    {
+      "id": "16427",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16437",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "16446",
+      "gold": "email_query",
+      "pred": "email_querycontact"
+    },
+    {
+      "id": "16470",
+      "gold": "email_addcontact",
+      "pred": "email_addcontact"
+    },
+    {
+      "id": "16518",
+      "gold": "email_sendemail",
+      "pred": "email_addcontact"
+    },
+    {
+      "id": "16523",
+      "gold": "email_querycontact",
+      "pred": "email_querycontact"
+    },
+    {
+      "id": "16535",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "16559",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "16583",
+      "gold": "email_querycontact",
+      "pred": "email_querycontact"
+    },
+    {
+      "id": "16593",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "16603",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16609",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16622",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "16624",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "16627",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16642",
+      "gold": "email_query",
+      "pred": "email_querycontact"
+    },
+    {
+      "id": "16669",
+      "gold": "email_query",
+      "pred": "email_querycontact"
+    },
+    {
+      "id": "16672",
+      "gold": "email_query",
+      "pred": "email_querycontact"
+    },
+    {
+      "id": "16677",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16698",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "16712",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16713",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16758",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16772",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16781",
+      "gold": "email_addcontact",
+      "pred": "email_addcontact"
+    },
+    {
+      "id": "16846",
+      "gold": "email_addcontact",
+      "pred": "email_addcontact"
+    },
+    {
+      "id": "16873",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "16874",
+      "gold": "email_querycontact",
+      "pred": "email_querycontact"
+    },
+    {
+      "id": "16880",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "16888",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16914",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16930",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16947",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "16975",
+      "gold": "email_querycontact",
+      "pred": "email_querycontact"
+    },
+    {
+      "id": "16987",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "16992",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "17011",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "17019",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "17020",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "17042",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "17052",
+      "gold": "email_query",
+      "pred": "email_querycontact"
+    },
+    {
+      "id": "17081",
+      "gold": "email_sendemail",
+      "pred": "email_sendemail"
+    },
+    {
+      "id": "17119",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "17135",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "17156",
+      "gold": "email_query",
+      "pred": "email_query"
+    },
+    {
+      "id": "17157",
+      "gold": "email_query",
+      "pred": "email_query"
+    }
+  ]
+}

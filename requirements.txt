@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+scipy
+sentence-transformers
+pytest
+python-dotenv
+groq
